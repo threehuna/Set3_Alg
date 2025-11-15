@@ -1,0 +1,7 @@
+# игнорим мусор
+.DS_Store
+.vscode/
+.idea/
+bin/
+obj/
+node_modules/
